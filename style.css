@@ -1,0 +1,105 @@
+/* Basic Styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f4f8;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: #172554;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: rgb(0, 43, 158);
+}
+
+/* Home Page */
+#home {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 60px;
+    min-height: 350px;
+}
+
+.content h1 {
+    color: #172554;
+    font-size: 40px;
+}
+
+.content h3 {
+    color: rgb(0, 174, 255);
+}
+
+#home img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Other Pages */
+.page {
+    background-color: white;
+    margin: 50px auto;
+    padding: 40px;
+    width: 70%;
+    min-height: 300px;
+    border-radius: 10px;
+}
+
+.page h1 {
+    color: #172554;
+}
+
+.page p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.page ul li {
+    padding: 10px;
+    font-size: 18px;
+}
+
+/* Buttons */
+.btn {
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background-color: #172554;
+}
+
+/* Footer */
+footer {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
